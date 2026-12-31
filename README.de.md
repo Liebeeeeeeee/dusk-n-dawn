@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="bilder/icon.png" width="112" alt="">
-
-# Dusk 'n Dawn
+<img src="bilder/titelbild.jpg" width="100%" alt="Dusk 'n Dawn: das Dorf im Abendrot mit dem Tor im Berg">
 
 **Jede Nacht stürmen Monster den Berg. Halte das Tor bis zum Morgen.**
 
@@ -17,10 +15,6 @@
 [Wiki](https://dusk-n-dawn.pages.dev/wiki) ·
 [Bestenliste](https://dusk-n-dawn.pages.dev/#liste) ·
 [English](README.md)
-
-<img src="bilder/banner.jpg" width="900" alt="Das Dorf in der Dämmerung mit dem Tor im Berg">
-
-<sub>Das Dorf unter dem Berg. Nur das Morgentor steht zwischen ihm und den Monstern.</sub>
 
 </div>
 

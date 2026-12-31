@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="bilder/icon.png" width="112" alt="">
-
-# Dusk 'n Dawn
+<img src="bilder/titelbild.jpg" width="100%" alt="Dusk 'n Dawn: the village at sunset with the gate in the mountain">
 
 **Monsters storm the mountain every night. Hold the gate until dawn.**
 
@@ -17,10 +15,6 @@
 [Wiki](https://dusk-n-dawn.pages.dev/wiki) ·
 [Leaderboard](https://dusk-n-dawn.pages.dev/#liste) ·
 [Deutsch](README.de.md)
-
-<img src="bilder/banner.jpg" width="900" alt="The village at dusk with the gate in the mountain">
-
-<sub>The village below the mountain. The dawn gate is all that stands between it and the monsters.</sub>
 
 </div>
 
