@@ -6,10 +6,12 @@
 
 [![Version](https://img.shields.io/github/v/release/Liebeeeeeeee/dusk-n-dawn?label=version&color=f3b04a&labelColor=1e1731)](https://github.com/Liebeeeeeeee/dusk-n-dawn/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-6b4fa0?labelColor=1e1731)
+![Android](https://img.shields.io/badge/Android-8%2B-3f9b6e?labelColor=1e1731)
 ![Languages](https://img.shields.io/badge/language-DE%20%7C%20EN-3f9b6e?labelColor=1e1731)
 ![Free alpha](https://img.shields.io/badge/free-alpha-c8453b?labelColor=1e1731)
 
-[**Download**](https://github.com/Liebeeeeeeee/dusk-n-dawn/releases/latest/download/DuskNDawn-Alpha.zip) ·
+[**Windows**](https://github.com/Liebeeeeeeee/dusk-n-dawn/releases/latest/download/DuskNDawn-Alpha.zip) ·
+[**Android**](https://github.com/Liebeeeeeeee/dusk-n-dawn/releases/latest/download/DuskNDawn-Alpha.apk) ·
 [Website](https://dusk-n-dawn.pages.dev) ·
 [Trailer](https://dusk-n-dawn.pages.dev/#oben) ·
 [Wiki](https://dusk-n-dawn.pages.dev/wiki) ·
@@ -46,6 +48,9 @@ Dusk 'n Dawn is a pixel fantasy game. By day you equip your team, research and d
 | System | File | Size |
 | :-- | :-- | :-- |
 | **Windows 10 / 11** | [DuskNDawn-Alpha.zip](https://github.com/Liebeeeeeeee/dusk-n-dawn/releases/latest/download/DuskNDawn-Alpha.zip) | about 375 MB |
+| **Android 8 or newer** | [DuskNDawn-Alpha.apk](https://github.com/Liebeeeeeeee/dusk-n-dawn/releases/latest/download/DuskNDawn-Alpha.apk) | about 377 MB |
+
+**Windows**
 
 1. Download the ZIP file.
 2. Unpack the whole folder.
@@ -53,6 +58,15 @@ Dusk 'n Dawn is a pixel fantasy game. By day you equip your team, research and d
 
 > [!NOTE]
 > Windows may warn you on the first start because the game is not signed. Click "More info" and then "Run anyway".
+
+**Android**
+
+1. Download the APK file on your phone.
+2. Open it and allow your browser to install apps. Android asks because the game does not come from the Play Store.
+3. Start `Dusk n Dawn`.
+
+> [!NOTE]
+> The phone version is brand new. If something does not work, open an [issue](https://github.com/Liebeeeeeeee/dusk-n-dawn/issues) and name your phone. Saves are not shared between PC and phone.
 
 ---
 
@@ -148,13 +162,22 @@ Every important enemy has an attack that only it can do. These eight come for th
 | <kbd>Tab</kbd> | Speed up (from day 30) |
 | <kbd>P</kbd> or <kbd>Esc</kbd> | Pause |
 
+**On the phone**
+
+| Finger | What it does |
+| :-- | :-- |
+| Hold on the cave | Aim and shoot |
+| Fireball button, bottom right | Fireball, also while you aim |
+| Tap a face at the bottom | Special attack |
+| Pinch in the menus | Zoom in |
+
 ---
 
 <a id="updates"></a>
 
 ## <img src="bilder/icon-updates.png" width="28" alt=""> Updates
 
-The game is an alpha and keeps growing. It looks for a new version when it starts and downloads it by itself. You can turn that off in the settings.
+The game is an alpha and keeps growing. It looks for a new version when it starts and downloads it by itself. You can turn that off in the settings. On the phone it only tells you that a new version is out, and you install it over the old one.
 
 <details>
 <summary><b>What happens to my save when the game updates?</b></summary>
